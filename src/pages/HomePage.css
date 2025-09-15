@@ -2,16 +2,10 @@
 
 @font-face {
   font-family: 'Progress Bold Italic';
-  src: url('../assets/fonts/progress_bolditalic.otf') format('opentype');
+  src: url('/assets/fonts/progress_bolditalic.otf') format('opentype');
   font-weight: bold;
   font-style: italic;
-}
-
-@font-face {
-  font-family: 'Sanyo Cyr';
-  src: url('../assets/fonts/sanyo_cyr.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
+  font-display: swap; /* Опционально, для лучшей загрузки */
 }
 
 @tailwind base;
